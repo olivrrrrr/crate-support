@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crate support and privacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111110;--card:#1E1D1B;--line:#2C2B28;--ink:#F4F1EA;--muted:#A39E94;--acid:#E4FF3A;--onacid:#111110}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spin{animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;overflow-x:clip}
+a{color:var(--ink);text-decoration-color:var(--acid);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acid);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:rgba(17,17,16,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:Anton,Impact,sans-serif;font-size:22px;letter-spacing:.5px;text-decoration:none;margin-right:auto}
+nav a.link{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}
+nav a.link:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding:clamp(36px,6vw,80px) 0 clamp(28px,4vw,48px)}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,52px)}
+h2{font-size:clamp(32px,4.5vw,40px);margin-bottom:20px}
+h3{font-size:18px;margin:0 0 6px}
+.lede{color:var(--muted);font-size:17px;max-width:34em;margin:16px 0 24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:var(--acid);color:var(--onacid);font-weight:700;text-decoration:none}
+.fig{width:100%;max-width:420px;justify-self:end;aspect-ratio:1}
+.fig svg{width:100%;height:100%;display:block}
+.spin{transform-origin:290px 150px;animation:turn 9s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+section{padding:clamp(32px,5vw,64px) 0;border-top:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:36px;padding:0;list-style:none}
+.steps li{background:var(--card);border-radius:20px;padding:18px}
+.num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acid);color:var(--onacid);font-weight:700;font-size:14px;margin-bottom:10px}
+.steps p,.qa p,.doc p,.doc li{color:var(--muted);margin:0}
+.qa{display:grid;gap:10px}
+details{background:var(--card);border-radius:16px;padding:0 18px}
+summary{cursor:pointer;font-weight:600;min-height:52px;display:flex;align-items:center;list-style:none;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;color:var(--acid);font-size:22px;font-weight:400}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:16px}
+.contact{margin-top:28px;background:var(--acid);color:var(--onacid);border-radius:20px;padding:22px}
+.contact h3{font-size:20px}
+.contact p{color:var(--onacid);margin:4px 0 0}
+.contact a{color:var(--onacid);text-decoration-color:var(--onacid);font-weight:700}
+.doc{max-width:44em}
+.doc .date{font-size:14px;color:var(--muted);margin:-8px 0 24px}
+.doc h3{margin-top:26px}
+.doc ul{margin:6px 0 0;padding-left:20px;display:grid;gap:6px}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--muted);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.fig{justify-self:center;max-width:340px}.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#top">CRATE</a>
+  <a class="link" href="#support">Support</a>
+  <a class="link" href="#privacy">Privacy</a>
+</div></nav>
+
+<main class="wrap" id="top">
+  <div class="hero">
+    <div>
+      <h1>Crate support</h1>
+      <p class="lede">Save it now, buy it when it's right. Found a record on YouTube or in a shop? Crate saves the exact pressing for later and tells you when a copy is listed on Discogs under your price. Help, answers and the privacy policy are all on this page.</p>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <div class="fig" aria-hidden="true">
+      <svg viewBox="0 0 420 420">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#E4FF3A" stop-opacity=".18"/><stop offset="1" stop-color="#E4FF3A" stop-opacity="0"/></radialGradient>
+        </defs>
+        <rect width="420" height="420" fill="url(#glow)"/>
+        <g class="spin">
+          <circle cx="290" cy="150" r="118" fill="#0A0A09"/>
+          <g fill="none" stroke="#2C2B28" stroke-width="1">
+            <circle cx="290" cy="150" r="108"/><circle cx="290" cy="150" r="96"/><circle cx="290" cy="150" r="84"/><circle cx="290" cy="150" r="72"/><circle cx="290" cy="150" r="60"/>
+          </g>
+          <circle cx="290" cy="150" r="42" fill="#E4FF3A"/>
+          <text x="290" y="146" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="20" fill="#111110">CRATE</text>
+          <text x="290" y="166" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" font-weight="700" fill="#111110">SIDE A</text>
+          <circle cx="290" cy="150" r="4" fill="#111110"/>
+        </g>
+        <g transform="translate(46 168)">
+          <rect x="4" y="12" width="230" height="230" rx="36" fill="#000" opacity=".45"/>
+          <rect width="230" height="230" rx="36" fill="#1E1D1B" stroke="#2C2B28"/>
+          <rect x="22" y="22" width="58" height="58" rx="10" fill="#2C2B28"/>
+          <circle cx="51" cy="51" r="22" fill="#0A0A09"/><circle cx="51" cy="51" r="9" fill="#E4FF3A"/>
+          <text x="208" y="46" text-anchor="end" font-family="Anton,Impact,sans-serif" font-size="26" fill="#F4F1EA">8</text>
+          <text x="208" y="64" text-anchor="end" font-family="Inter,sans-serif" font-size="13" fill="#A39E94">for sale</text>
+          <text x="22" y="168" font-family="Anton,Impact,sans-serif" font-size="44" fill="#E4FF3A">UNDER £18</text>
+          <text x="22" y="194" font-family="Inter,sans-serif" font-size="15" font-weight="600" fill="#F4F1EA">£16 now · Exodus</text>
+          <text x="22" y="214" font-family="Inter,sans-serif" font-size="12" fill="#A39E94">Bob Marley &amp; The Wailers</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <section id="support">
+    <h2>How Crate works</h2>
+    <ol class="steps">
+      <li><span class="num">1</span><h3>Save a record</h3><p>On a YouTube vinyl rip, tap Share, then Crate, or paste the link. In a shop, tap Scan a record and point the camera at the barcode or label.</p></li>
+      <li><span class="num">2</span><h3>Get the pressing</h3><p>Crate finds the exact Discogs release and puts it on your wantlist. If it isn't sure, it asks you to pick.</p></li>
+      <li><span class="num">3</span><h3>Set your price</h3><p>Pick a target. When a copy is listed under it, the widget and an alert say UNDER £X.</p></li>
+    </ol>
+
+    <h2>Answers</h2>
+    <div class="qa">
+      <details><summary>Crate picked the wrong pressing</summary><p>Open the record and tap Change pressing. Crate moves the want on Discogs to the one you choose. It only takes a pressing off your wantlist if Crate put it there.</p></details>
+      <details><summary>Will Crate delete things from my Discogs wantlist?</summary><p>Only wants Crate added itself, and only when you change a pressing or remove a record and choose to remove it from Discogs too. Wants you bring in from your Discogs wantlist are never removed by Crate on its own.</p></details>
+      <details><summary>Why don't I see a price?</summary><p>Discogs lets apps show marketplace prices for up to 6 hours. After that Crate hides them until it checks again. Open Crate to refresh. The widget says when prices need a refresh.</p></details>
+      <details><summary>Price alerts aren't arriving</summary><p>Check that alerts are on in Crate's Profile, and in Settings, Notifications, Crate. Crate checks prices when you open it and when iOS gives it background time, so turn on Background App Refresh for Crate. iOS decides how often that happens.</p></details>
+      <details><summary>Can Crate watch my existing Discogs wantlist?</summary><p>Yes. After you connect Discogs, the crate offers to watch your wantlist. It brings in your newest 200 wants and starts checking their prices.</p></details>
+      <details><summary>How does Save for next visit work?</summary><p>After a scan, type the shop's price and, if you like, the shop's name. Crate keeps the record with that price, adds an At (shop) filter to your crate, and watches Discogs for a copy under the price you choose. The shop name and price stay on your phone.</p></details>
+      <details><summary>The scanner won't open the camera</summary><p>Crate asks for the camera the first time you tap Scan. If you said no, turn it on in Settings, Crate, Camera. You can also choose a photo of the sleeve instead.</p></details>
+      <details><summary>The share sheet doesn't show Crate</summary><p>In the share sheet, scroll the row of apps to the end, tap More, and turn on Crate. You can drag it to the front.</p></details>
+      <details><summary>How do I disconnect Discogs or delete my data?</summary><p>Disconnect Discogs in Profile. Remove any record from your crate at any time. Deleting the app deletes everything Crate kept on your device. Crate has no servers, so there's nothing else to delete.</p></details>
+    </div>
+
+    <div class="contact" id="contact">
+      <h3>Still stuck?</h3>
+      <p>Email <a href="mailto:crate.wantlist@gmail.com">crate.wantlist@gmail.com</a> with what happened and your iOS version. In the app, Profile, Suggest a feature or report a problem does the same. You'll get a reply within a few days.</p>
+    </div>
+  </section>
+
+  <section id="privacy">
+    <div class="doc">
+      <h2>Privacy policy</h2>
+      <p class="date">Last updated 2 December 2026 (version 1.0)</p>
+      <p>Crate has no servers of its own, no accounts, no analytics, no ads and no tracking.</p>
+
+      <h3>What stays on your device</h3>
+      <ul>
+        <li>Your crate: the links you share or paste, the records Crate matched, your target prices, and the prices it checked. These are saved only on your iPhone or iPad, shared by the Crate app, its share extension and its widget.</li>
+        <li>Your Discogs sign-in. When you connect Discogs, Crate keeps the access token Discogs gives it in your device's Keychain, and your Discogs username in the app's settings. Crate never sees your Discogs password: you sign in on Discogs' own page.</li>
+        <li>The camera. When you scan a record, the picture is read on your device to find a barcode or the words on the label. No picture leaves your device. If you choose a photo instead, Crate sees only that photo, never your photo library.</li>
+        <li>Shop names and shop prices you type when you save a scan for your next visit, and your last few shop names, are saved only on your device. Crate never uses your location.</li>
+        <li>Notifications. Price alerts are created on your device and may show the record's cover from your device. Crate removes them once they're 6 hours old.</li>
+        <li>Deleting Crate deletes all of this from your device.</li>
+      </ul>
+
+      <h3>What Crate sends, and to whom</h3>
+      <ul>
+        <li>YouTube, to read the title and description of a video you shared, to find the record and any Discogs link the uploader added.</li>
+        <li>Discogs, to search for the record (using a video's title, or the barcode, catalogue number or label words Crate read from a scan), to add or remove records on your wantlist when you ask, to read your wantlist when you ask Crate to watch it, to read your Discogs profile name and picture, and to check marketplace prices for records in your crate.</li>
+        <li>These services handle that information under their own privacy policies. Crate sends your information nowhere else, and never sells or shares it.</li>
+      </ul>
+
+      <h3>What Crate does not do</h3>
+      <ul>
+        <li>No Crate account and no Crate servers.</li>
+        <li>No analytics, advertising or tracking, and no third-party tracking code.</li>
+        <li>No access to your contacts, photo library, location or microphone.</li>
+      </ul>
+
+      <h3>Your choices</h3>
+      <ul>
+        <li>Disconnect Discogs in Profile. This deletes the access token from your device. You can also remove Crate's access in your Discogs settings, under Applications.</li>
+        <li>Remove a record from your crate at any time.</li>
+        <li>Turn off price alerts in Profile, or in Settings, Notifications, Crate.</li>
+      </ul>
+
+      <h3>Children</h3>
+      <p>Crate is not directed at children under 13 and does not knowingly collect their information.</p>
+
+      <h3>Changes and contact</h3>
+      <p>If this policy changes, the new version will appear here with a new date. Questions about your privacy or this policy: <a href="mailto:crate.wantlist@gmail.com">crate.wantlist@gmail.com</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  Crate by Oliver Ekwalla. This application uses Discogs' API but is not affiliated with, sponsored or endorsed by Discogs. 'Discogs' is a trademark of Zink Media, LLC.
+</div></footer>
+</body>
+</html>
